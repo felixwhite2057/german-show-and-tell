@@ -21,10 +21,14 @@ html, body {
     background-color: #0d1b2a; 
 }
 
-.header a {
+.header a, .header p {
     text-decoration: none;
     color: #ececec;
     font-weight: bold;
+}
+
+.header p {
+    font-size: 30px;
 }
 
 .header .home-link {
