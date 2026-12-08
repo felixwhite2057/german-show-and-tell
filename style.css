@@ -57,3 +57,59 @@ html, body {
     background-color: #ececec;
     color: #0d1b2a;
 }
+
+.homepage h1 {
+    text-align: center;
+    margin: 20px;
+    font-size: 50px;
+}
+
+.main, .left, .right {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.left, .right {
+    flex-direction: column;
+}
+
+.left {
+    justify-content: flex-start;
+    flex: 2;
+    align-items: flex-start;
+    padding-left: 60px;
+}
+
+.left p {
+    width: 800px;
+}
+
+.left img {
+    margin-bottom: 60px;
+}
+
+.right {
+    flex: 1;
+}
+
+.right ul {
+    background-color: #1b263b;
+    padding: 40px;
+    padding-left: 60px;
+    border-left: 10px solid #415a77;
+}
+
+.right li::marker {
+    color: #ececec;
+}
+
+.right a {
+    color: #ececec;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.right a:hover {
+    text-decoration: underline;
+}
